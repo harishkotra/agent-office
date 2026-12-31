@@ -612,7 +612,7 @@ export class OfficeScene extends Phaser.Scene {
                     let prevY = agent.y;
                     let lastAction = '';
 
-                    agent.onChange(() => {
+                    (agent as any).onChange(() => {
                         this.tweens.add({
                             targets: container,
                             x: agent.x * 16,

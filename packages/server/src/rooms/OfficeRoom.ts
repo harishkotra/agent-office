@@ -22,7 +22,7 @@ interface RelationshipEdge {
     updatedAt: string;
 }
 
-export class OfficeRoom extends Room<OfficeState> {
+export class OfficeRoom extends Room<{ state: OfficeState }> {
     private static activeRoom: OfficeRoom | null = null;
 
     maxClients = 100;
@@ -751,7 +751,7 @@ export class OfficeRoom extends Room<OfficeState> {
         client.send('layout-sync', { name: 'default', layout: this.currentLayout });
     }
 
-    onLeave(client: Client, consented: boolean) {
+    onLeave(client: Client, code?: number) {
         console.log(client.sessionId, "left the office room!");
     }
 

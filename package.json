@@ -14,13 +14,13 @@
     "start": "sh -c 'npm run start --workspace=@agent-office/server & SERVER_PID=$!; npm run dev --workspace=@agent-office/ui; kill $SERVER_PID'"
   },
   "devDependencies": {
-    "typescript": "^5.4.2",
-    "jest": "^29.7.0",
-    "ts-jest": "^29.1.2",
-    "@types/jest": "^29.5.12",
-    "eslint": "^8.57.0",
-    "@typescript-eslint/parser": "^7.1.1",
-    "@typescript-eslint/eslint-plugin": "^7.1.1",
-    "prettier": "^3.2.5"
+    "typescript": "^6.0.0",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.16",
+    "@types/jest": "^30.0.0",
+    "eslint": "^10.17.0",
+    "@typescript-eslint/parser": "^8.79.0",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "prettier": "^3.10.3"
   }
 }
