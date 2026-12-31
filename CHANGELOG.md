@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.0.3] - 2026-12-31
+
+### Changed
+- Updated all workspace and example dependencies to latest versions (with `typescript` pinned to `^6.0.0` for `ts-jest` compatibility).
+- Updated TypeScript configs (`tsconfig.base.json`, `packages/cli/tsconfig.json`) for TypeScript 6.0 compatibility.
+- Updated Colyseus server and UI integration (`@colyseus/ws-transport`, `OfficeRoom`, `Game.ts`) for Colyseus 0.18 and `@colyseus/schema` 5.0 compatibility.
+
 ## [0.0.2] - 2026-04-13
 
 ### Added

@@ -1,5 +1,6 @@
 import express from 'express';
 import { Server } from 'colyseus';
+import { WebSocketTransport } from '@colyseus/ws-transport';
 import { createServer } from 'http';
 import { OfficeRoom } from './rooms/OfficeRoom';
 
@@ -35,7 +36,9 @@ app.get('/api/episode-recap', (req, res) => {
 // Create HTTP and Colyseus server
 const httpServer = createServer(app);
 const colyseusServer = new Server({
-    server: httpServer,
+    transport: new WebSocketTransport({
+        server: httpServer,
+    }),
 });
 
 // Define Rooms
